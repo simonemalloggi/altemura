@@ -6,7 +6,7 @@ Scheda tecnica BeeStudio.
 - Stato: anteprima, in attesa di approvazione del cliente
 - Anteprima: https://altemura.bee-studio.it (da attivare)
 - Dominio definitivo: da definire
-- Hosting: Cloudflare Pages collegato a questo repository (branch main)
+- Hosting: GitHub Pages (come Cecconi); dominio su Wix fino alla scadenza di marzo 2027, poi trasferimento su register.it
 - Modulo contatti: Web3Forms, oggi disattivato (anteprima)
 
 ## Struttura

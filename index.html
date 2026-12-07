@@ -6,10 +6,14 @@
 <meta name="robots" content="noindex, nofollow"><!-- ANTEPRIMA: rimuovere al lancio -->
 <title>Studio Fisioterapico Altemura</title>
 <meta name="description" content="Studio fisioterapico a Marina di Massa. RPG, manipolazioni vertebrali, Tecar, laser, kinesiotaping, linfodrenaggio Vodder, riabilitazione domiciliare e corsi di gruppo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Outfit;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/outfit-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/outfit-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/outfit-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
 /* VOICE clinico ma caldo, sicuro, professionale: poco colore, molto respiro
    IDEA una tavola anatomica moderna: la colonna vertebrale come filo conduttore
    PICTURE colonna vertebrale illustrata su campo verde scuro, con i punti di trattamento
@@ -152,7 +156,6 @@ footer a{color:#fff;text-decoration:none}
   <nav class="nav">
     <a class="logo" href="#top" aria-label="Studio Fisioterapico Altemura, home"><img src="img/logo-light.png" alt="Logo AL fisioterapista" width="58" height="52"><span><b>Studio Fisioterapico</b><small>Leonardo Altemura</small></span></a>
     <div class="links"><a href="#servizi">Servizi</a><a href="#chi-sono">Chi sono</a><a href="#studio">Lo studio</a><a href="#corsi">Corsi</a><a href="#contatti">Contatti</a></div>
-    <span class="credit" style="font-size:13px;opacity:.75">Sito realizzato da <a href="https://bee-studio.it">BeeStudio</a></span>
     <a class="btn b-lime" href="https://wa.me/393393071026"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3Z"/></svg><span>Prenota su WhatsApp</span></a>
   </nav>
 </header>
@@ -244,7 +247,7 @@ footer a{color:#fff;text-decoration:none}
         <a href="mailto:leonardoaltemura@msn.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p><b>Email</b><span>leonardoaltemura@msn.com</span></p></a>
         <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><p><b>Via Montegrappa, 54100 Marina di Massa (MS)</b><span>Lunedì a venerdì, 15:00 alle 20:00</span></p></div>
       </div>
-      <div class="map">La mappa Google si carica solo dopo il consenso ai cookie.<br><button class="btn b-green" type="button" id="mapbtn">Mostra la mappa</button></div>
+      <div class="map">La mappa di Google si carica solo se premi il pulsante: da quel momento Google può installare i propri cookie (<a href="cookie.html">dettagli</a>).<br><button class="btn b-green" type="button" id="mapbtn">Mostra la mappa</button></div>
     </div>
     <form id="f" action="https://api.web3forms.com/submit" method="POST">
       <h3>Scrivimi un messaggio</h3>
@@ -256,8 +259,8 @@ footer a{color:#fff;text-decoration:none}
         <label for="tel">Telefono *<input id="tel" name="telefono" type="tel" required autocomplete="tel"></label>
         <label for="email">Email *<input id="email" name="email" type="email" required autocomplete="email"></label>
       </div>
-      <label for="msg">Messaggio<textarea id="msg" name="messaggio" placeholder="Descrivi brevemente il motivo della richiesta"></textarea></label>
-      <label class="chk" for="privacy"><input id="privacy" type="checkbox" required><span>Ho letto l'informativa privacy e acconsento al trattamento dei dati per essere ricontattato. *</span></label>
+      <label for="msg">Messaggio<textarea id="msg" name="messaggio" placeholder="Descrivi brevemente il motivo della richiesta"></textarea><small style="font-size:13px;opacity:.8">Bastano poche righe: i dettagli clinici li vediamo insieme durante la visita.</small></label>
+      <label class="chk" for="privacy"><input id="privacy" type="checkbox" required><span>Ho letto l'<a href="privacy.html" target="_blank">informativa privacy</a> e acconsento al trattamento dei dati, compresi quelli sulla salute eventualmente indicati nel messaggio, per essere ricontattato. *</span></label>
       <button class="btn b-green" type="submit" style="justify-self:start">Invia richiesta</button>
       <p id="ok">Anteprima: l'invio è disattivato. Nel sito definitivo il messaggio arriverà via email tramite Web3Forms.</p>
     </form>
@@ -267,7 +270,8 @@ footer a{color:#fff;text-decoration:none}
 <footer class="band" style="padding-block:32px">
   <div class="wrap">
     <img src="img/logo-light.png" alt="" width="44" height="40" style="height:40px;width:auto"><span>© 2026 Studio Fisioterapico Altemura Leonardo · Marina di Massa</span>
-    <div class="fl"><a href="#">Privacy policy</a><a href="#">Cookie policy</a><a href="#contatti">Contatti</a></div>
+    <div class="fl"><a href="privacy.html">Privacy policy</a><a href="cookie.html">Cookie policy</a><a href="#contatti">Contatti</a></div>
+    <span class="credit">Sito realizzato da <a href="https://bee-studio.it" target="_blank" rel="noopener">BeeStudio</a></span>
   </div>
 </footer>
 
@@ -314,7 +318,7 @@ s.innerHTML=g;
 
 const f=document.getElementById('f');
 f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';});
-document.getElementById('mapbtn').addEventListener('click',e=>{e.target.parentElement.textContent='Nel sito definitivo qui comparirà la mappa di Google con il percorso per lo studio.';});
+document.getElementById('mapbtn').addEventListener('click',e=>{const m=e.target.parentElement;m.innerHTML='<iframe title="Mappa dello studio" src="https://www.google.com/maps?q=Via+Montegrappa,+54100+Marina+di+Massa+MS&output=embed" style="border:0;width:100%;height:100%;min-height:300px;border-radius:inherit" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';m.style.padding='0';});
 }
 </script>
 </body>

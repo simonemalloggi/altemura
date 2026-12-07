@@ -3,9 +3,9 @@
 Scheda tecnica BeeStudio.
 
 - Cliente: Studio Fisioterapico Altemura (Leonardo Altemura), Marina di Massa
-- Stato: anteprima, in attesa di approvazione del cliente
+- Stato: online su GitHub Pages
 - Anteprima: https://altemura.bee-studio.it (da attivare)
-- Dominio definitivo: da definire
+- Dominio definitivo: www.studiofisioterapicoaltemura.com (registrato su Wix fino a marzo 2027)
 - Hosting: GitHub Pages (come Cecconi); dominio su Wix fino alla scadenza di marzo 2027, poi trasferimento su register.it
 - Modulo contatti: Web3Forms, oggi disattivato (anteprima)
 

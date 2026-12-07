@@ -1,0 +1,25 @@
+# Studio Fisioterapico Altemura
+
+Scheda tecnica BeeStudio.
+
+- Cliente: Studio Fisioterapico Altemura (Leonardo Altemura), Marina di Massa
+- Stato: anteprima, in attesa di approvazione del cliente
+- Anteprima: https://altemura.bee-studio.it (da attivare)
+- Dominio definitivo: da definire
+- Hosting: Cloudflare Pages collegato a questo repository (branch main)
+- Modulo contatti: Web3Forms, oggi disattivato (anteprima)
+
+## Struttura
+
+- `index.html` sito a pagina singola, stili e script inclusi
+- `img/` immagini WebP e loghi PNG
+
+## Checklist lancio
+
+1. Rimuovere `<meta name="robots" content="noindex, nofollow">` da index.html
+2. Inserire la chiave Web3Forms del cliente e riattivare l'invio del modulo
+3. Pubblicare privacy policy e cookie policy (oggi i link puntano a #)
+4. Collegare il dominio del cliente in Cloudflare Pages e verificare HTTPS
+5. Sitemap e Google Search Console
+6. Test del modulo e controllo da telefono
+7. Aggiornare la scheda nel gestionale BeeStudio

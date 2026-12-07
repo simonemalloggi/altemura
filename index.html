@@ -324,12 +324,13 @@ const f=document.getElementById('f');
 f.addEventListener('submit',async e=>{e.preventDefault();const ok=document.getElementById('ok'),b=document.getElementById('fbtn');
   const d=Object.fromEntries(new FormData(f));if(d.email)d.replyto=d.email;b.disabled=true;b.textContent='Invio in corso…';
   try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});const j=await r.json();
-    if(j.success){ok.textContent='Grazie, il messaggio è stato inviato. Ti ricontatterò al più presto.';f.reset();}else{ok.textContent='Invio non riuscito. Riprova oppure scrivimi su WhatsApp.';}}
+    if(j.success){window.bsConta&&bsConta('form');ok.textContent='Grazie, il messaggio è stato inviato. Ti ricontatterò al più presto.';f.reset();}else{ok.textContent='Invio non riuscito. Riprova oppure scrivimi su WhatsApp.';}}
   catch{ok.textContent='Invio non riuscito: controlla la connessione oppure scrivimi su WhatsApp.';}
   ok.style.display='block';b.disabled=false;b.textContent='Invia richiesta';});
 document.getElementById('mapbtn').addEventListener('click',e=>{const m=e.target.parentElement;m.innerHTML='<iframe title="Mappa dello studio" src="https://www.google.com/maps?q=Via+Montegrappa,+54100+Marina+di+Massa+MS&output=embed" style="border:0;width:100%;height:100%;min-height:300px;border-radius:inherit" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';m.style.padding='0';});
 }
 </script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "11d52b1cf7ff437a8256f7cd98c64841"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(()=>{const U="https://beestudio-contatori.simone-malloggi.workers.dev/e?t=";window.bsConta=t=>{try{navigator.sendBeacon(U+t)}catch(e){}};document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[href]");if(!a)return;const h=a.getAttribute("href")||"";if(/wa\.me|whatsapp/i.test(h))bsConta("wa");else if(/^tel:/i.test(h))bsConta("tel")},true)})();</script>
 </body>
 </html>

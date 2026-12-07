@@ -169,7 +169,7 @@ footer a{color:#fff;text-decoration:none}
 <li><b>Dati inviati con il modulo contatti</b>: nome, cognome, telefono, email e il testo del messaggio.</li>
 <li><b>Dati sulla salute</b>: il modulo non è pensato per raccogliere informazioni cliniche. Se nel messaggio descrivi un disturbo o una condizione di salute, questi dati sono trattati solo per rispondere alla tua richiesta e organizzare l'eventuale visita.</li>
 <li><b>Dati di navigazione</b>: il servizio che ospita il sito registra automaticamente dati tecnici come l'indirizzo IP, per motivi di sicurezza e di funzionamento.</li>
-<li><b>Statistiche di visita</b>: per sapere in forma aggregata quante persone visitano le pagine usiamo Cloudflare Web Analytics, che non installa cookie, non identifica il visitatore e non lo segue su altri siti.</li>
+<li><b>Statistiche di visita</b>: per sapere in forma aggregata quante persone visitano le pagine usiamo Cloudflare Web Analytics, che non installa cookie, non identifica il visitatore e non lo segue su altri siti. Contiamo inoltre, solo come totale giornaliero e senza dati personali, i clic sui pulsanti WhatsApp e telefono e gli invii del modulo.</li>
 </ul>
 <h2>Perché li trattiamo e su quale base</h2>
 <ul>
@@ -199,5 +199,6 @@ footer a{color:#fff;text-decoration:none}
   </div>
 </footer>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "11d52b1cf7ff437a8256f7cd98c64841"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(()=>{const U="https://beestudio-contatori.simone-malloggi.workers.dev/e?t=";window.bsConta=t=>{try{navigator.sendBeacon(U+t)}catch(e){}};document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[href]");if(!a)return;const h=a.getAttribute("href")||"";if(/wa\.me|whatsapp/i.test(h))bsConta("wa");else if(/^tel:/i.test(h))bsConta("tel")},true)})();</script>
 </body>
 </html>
